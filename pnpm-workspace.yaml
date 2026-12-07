@@ -1,10 +1,12 @@
 allowBuilds:
   esbuild: true
   serverless: true
+minimumReleaseAgeExclude:
+  - glob@14.0.8
 overrides:
   velocityjs: ^2.1.7
   cron-parser: ^5.7.0
-  glob: 14.0.2
-  minimatch: 11.0.1
+  glob: 14.0.8
+  minimatch: 11.0.10
   node-domexception: file:.stubs/node-domexception
   undici: ^6.28.1
