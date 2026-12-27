@@ -19,6 +19,6 @@
   "devDependencies": {
     "eslint": "^10.17.0",
     "neostandard": "^0.14.2",
-    "serverless-offline": "^14.8.5"
+    "serverless-offline": "^14.8.6"
   }
 }

@@ -23,8 +23,8 @@ importers:
         specifier: ^0.14.2
         version: 0.14.2(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)
       serverless-offline:
-        specifier: ^14.8.5
-        version: 14.8.5(serverless@4.40.0)(supports-color@7.2.0)
+        specifier: ^14.8.6
+        version: 14.8.6(serverless@4.40.0)(supports-color@7.2.0)
 
 packages:
 
@@ -881,12 +881,9 @@ packages:
   json-stable-stringify-without-jsonify@1.0.1:
     resolution: {integrity: sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw==}
 
-  json-stringify-safe@5.0.1:
-    resolution: {integrity: sha512-ZClg6AaYvamvYEE82d3Iyd3vSSIjQ+odgjaTzRuO3s7toCdFKczob2i0zCh7JE8kWn17yvAWhUVxvqGwUalsRA==}
-
-  jsonpath-plus@10.4.0:
-    resolution: {integrity: sha512-T92WWatJXmhBbKsgH/0hl+jxjdXrifi5IKeMY02DWggRxX0UElcbVzPlmgLTbvsPeW1PasQ6xE2Q75stkhGbsA==}
-    engines: {node: '>=18.0.0'}
+  jsonpath-plus@11.3.0:
+    resolution: {integrity: sha512-l7zpg7itqXMNbyVXrPWvR0976Rx2cirJ1Stqt3Xf/2VYPlMMefgnAGJ7WQNMkvO5nxhTspZdlGE/p5SH3cW8mw==}
+    engines: {node: '>=22.0.0'}
     hasBin: true
 
   jsonschema@1.5.0:
@@ -952,10 +949,6 @@ packages:
     hasBin: true
     peerDependencies:
       eslint: ^9.22.0 || ^10.0.0
-
-  nock@13.5.6:
-    resolution: {integrity: sha512-o2zOYiCpzRqSzPj0Zt/dQ/DqZeYoaQ7TUonc/xUPjCGl9WeHpNbxgVvOquXYAaJzI0M9BXV3HTzG0p8IUAbBTQ==}
-    engines: {node: '>= 10.13'}
 
   npm-run-path@5.3.0:
     resolution: {integrity: sha512-ppwTtiJZq0O/ai0z7yfudtBpWIoxM8yE6nHi1X47eFR2EWORqfbu6CnPlNsjeN683eT0qG6H/Pyf9fCcvjnnnQ==}
@@ -1023,10 +1016,6 @@ packages:
   process-nextick-args@2.0.1:
     resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
 
-  propagate@2.0.1:
-    resolution: {integrity: sha512-vGrhOavPSTz4QVNuBNdcNXePNdNMaO1xj9yBeH1ScQPjk/rhg9sSlCXPhMkFuaNNW/syTvYqsnbIJxMBfRbbag==}
-    engines: {node: '>= 8'}
-
   punycode@2.3.1:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
     engines: {node: '>=6'}
@@ -1053,9 +1042,9 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  serverless-offline@14.8.5:
-    resolution: {integrity: sha512-20TD6ccW2L+QHAW0VRVYYN+1GEMeVHDzuIqzImDVQRzcP1ZUeu9lyu2UJObA11+8CdcGcf55RrFcgKi3874BqQ==}
-    engines: {node: '>=20.19.0'}
+  serverless-offline@14.8.6:
+    resolution: {integrity: sha512-8QO+nM5PNiu2u8F5Ipz/M9aLf2/hyEm9/lp53l5BrHvT5JV9/4BgZXSc/qlgeyja0n64ZQFqQGfH6T9K4i/g5g==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       serverless: ^4.0.0
 
@@ -2182,9 +2171,7 @@ snapshots:
 
   json-stable-stringify-without-jsonify@1.0.1: {}
 
-  json-stringify-safe@5.0.1: {}
-
-  jsonpath-plus@10.4.0:
+  jsonpath-plus@11.3.0:
     dependencies:
       '@jsep-plugin/assignment': 1.4.0(jsep@1.6.0)
       '@jsep-plugin/regex': 1.1.0(jsep@1.6.0)
@@ -2257,14 +2244,6 @@ snapshots:
       - ts-declaration-location
       - typescript
 
-  nock@13.5.6(supports-color@7.2.0):
-    dependencies:
-      debug: 4.4.3(supports-color@7.2.0)
-      json-stringify-safe: 5.0.1
-      propagate: 2.0.1
-    transitivePeerDependencies:
-      - supports-color
-
   npm-run-path@5.3.0:
     dependencies:
       path-key: 4.0.0
@@ -2324,8 +2303,6 @@ snapshots:
 
   process-nextick-args@2.0.1: {}
 
-  propagate@2.0.1: {}
-
   punycode@2.3.1: {}
 
   qified@0.10.1:
@@ -2352,7 +2329,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  serverless-offline@14.8.5(serverless@4.40.0)(supports-color@7.2.0):
+  serverless-offline@14.8.6(serverless@4.40.0)(supports-color@7.2.0):
     dependencies:
       '@aws-sdk/client-lambda': 3.1162.0
       '@hapi/boom': 10.0.1
@@ -2368,11 +2345,10 @@ snapshots:
       java-invoke-local: 0.0.6
       jose: 5.10.0
       js-string-escape: 1.0.1
-      jsonpath-plus: 10.4.0
+      jsonpath-plus: 11.3.0
       jsonschema: 1.5.0
       jszip: 3.10.2
       luxon: 3.7.2
-      nock: 13.5.6(supports-color@7.2.0)
       p-memoize: 7.1.1
       serverless: 4.40.0
       tree-kill: 1.2.2
